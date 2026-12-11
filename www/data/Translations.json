@@ -4928,7 +4928,7 @@
     "[It's so strong, you'll only be able to use it when you and your Kid have had this exact conversation.\\!\\ So if you loop back to Dormont, you'll have to talk to them all over again!\\!\\ Remember that, okay?]\\m[rb]": {
       "Japanese": "[あまりに強力だから、きみとちびっ子君が今の会話をした後じゃないと使えない。\\! つまりループしてドーモントに戻ったら、またちびっ子と同じ会話をしなきゃならないんだ！\\!\\ 忘れないようにね。いい？]\\m[rb]",
       "French": "[Elle est forte : tu ne pourras l'utiliser qu'après avoir discuté de ça avec l'Enfant.\\!\\ Si ta boucle te ramène à Dormont, tu devras lui reparler !\\!\\ D'accord ?]\\m[rb]",
-      "Portuguese": "[É tão forte que você só vai poder usar quando você e a sua Criança tiverem tido exatamente esta conversa.\\!\\ Então, se você voltar no loop até Dormont, vai ter que conversar com ela tudo de novo!\\!\\ Lembre disso, tá?]\\m[rb]"
+      "Portuguese": "[É tão forte que você só vai poder usar quando você e a sua Criança tiverem conversado exatamente sobre isso.\\!\\ Então, se você voltar no loop até Dormont, vai ter que conversar com ela tudo de novo!\\!\\ Lembre disso, tá?]\\m[rb]"
     },
     "\\m[vtuto][Your Kid learned the skill \"Billion Blows Technique\" again!!!]\\m[rb]": {
       "Japanese": "\\m[vtuto][ちびっ子君がまた「百万叩きの術」を覚えた！]\\m[rb]",
@@ -45253,7 +45253,7 @@
     "[It's so strong, you'll only be able to use it when you and your Housemaiden have had this exact conversation.\\!\\ So if you loop back to Dormont, you'll have to talk to her all over again!\\!\\ Remember that, okay?]\\m[rb]": {
       "Japanese": "[あまりに強力だから、きみと侍祭君が今の会話をした後じゃないと使えない。\\!つまりループしてドーモントに戻ったら、また彼女と同じ会話をしなきゃならないんだ！\\!\\ 忘れないようにね。\\!いい？]\\m[rb]",
       "French": "[Elle est forte : tu ne pourras l'utiliser qu'après avoir eu cette conversation avec ton Ancille.\\!\\ Si ta boucle te ramène à Dormont, tu devras lui reparler !]\\!\\\\m[rb]",
-      "Portuguese": "[É tão forte que você só vai poder usar quando você e a sua Serva da Casa tiverem tido exatamente esta conversa.\\!\\ Então, se você voltar no loop até Dormont, vai ter que conversar com ela tudo de novo!\\!\\ Lembre disso, tá?]\\m[rb]"
+      "Portuguese": "[É tão forte que você só vai poder usar quando você e a sua Serva da Casa tiverem conversado exatamente sobre isso.\\!\\ Então, se você voltar no loop até Dormont, vai ter que conversar com ela tudo de novo!\\!\\ Lembre disso, tá?]\\m[rb]"
     },
     "\\m[vtuto][Your Housemaiden learned how to use \"Holy Care Shield\" again!!!]\\m[rb]": {
       "Japanese": "\\m[vtuto][侍祭君がまた「ホーリーケアシールド」の使い方を覚えた！]\\m[rb]",
@@ -45548,7 +45548,7 @@
     "But you don't, Siffrin!!!\\!\\ You're just as lost and useless as I am!!!": {
       "Japanese": "でも全然違うからね、シフラン！\\!\\ あなただってわたしと同じで迷いがあるし、役立たずなんだから！！！",
       "French": "Mais ce n'est pas le cas, Siffrin !!!\\!\\ Toi non plus, tu ne sais pas ce que tu fais, et tu es aussi inutile que moi !!!",
-      "Portuguese": "Mas não conhece, Siffrin!!!\\!\\ Você tá tão sem rumo e sem serventia quanto eu!!!"
+      "Portuguese": "Mas você não me conhece, Siffrin!!!\\!\\ Você tá tão sem rumo e sem serventia quanto eu!!!"
     },
     "So stop!!!\\!\\ Talking!!!\\!\\ As if you know me!!!!!!": {
       "Japanese": "だからもう！！！\\!\\ 分かったような！！！\\!\\ 口をきかないで！！！",
@@ -47168,7 +47168,7 @@
     "[It's so strong, you'll only be able to use it when you and your Researcher have had this exact conversation.\\!\\ So if you loop back to Dormont, you'll have to talk to her all over again!\\!\\ Remember that, okay?]\\m[rb]": {
       "Japanese": "[あまりに強力だから、きみと研究者が今の会話をした後じゃないと使えない。\\! つまりループしてドーモントに戻ったら、また彼女と同じ会話をしなきゃならないんだ！\\!\\ 忘れないようにね。\\!いい？]\\m[rb]",
       "French": "[Elle est forte : tu ne pourras l'utiliser qu'après avoir discuté de ça avec ta Chercheuse.\\!\\ Si ta boucle te ramène à Dormont, tu devras lui reparler !\\!\\ OK ?]\\m[rb]",
-      "Portuguese": "[É tão forte que você só vai poder usar quando você e a sua Pesquisadora tiverem tido exatamente esta conversa.\\!\\ Então, se você voltar no loop até Dormont, vai ter que conversar com ela tudo de novo!\\!\\ Lembre disso, tá?]\\m[rb]"
+      "Portuguese": "[É tão forte que você só vai poder usar quando você e a sua Pesquisadora tiverem conversado exatamente sobre isso.\\!\\ Então, se você voltar no loop até Dormont, vai ter que conversar com ela tudo de novo!\\!\\ Lembre disso, tá?]\\m[rb]"
     },
     "\\m[vtuto][Your Researcher learned the skill \"Craft Break α\" again!!!]\\m[rb]": {
       "Japanese": "\\m[vtuto][研究者がまた「クラフトブレイクα」の使い方を覚えた！]\\m[rb]",
@@ -59798,7 +59798,7 @@
     "(The Favor Trees seem to be popular among people in Vaugarde lately.\\!\\ You think that if people came to make a wish, they'd probably wish for Vaugarde to be saved...)": {
       "Japanese": "(最近のヴォーガルドでは、願いの木が人気のようだ。\\!ここに来る人たちはきっと、ヴォーガルドの無事を祈っているんだろう...)",
       "French": "(Les Arbres aux souhaits semblent populaires parmi les Vaugardiens.\\!\\ Tu te dis que s'ils venaient faire un vœu, ils souhaiteraient que Vaugarde soit sauvée...)",
-      "Portuguese": "(As Árvores dos Favores parecem estar populares entre o pessoal de Vaugarde ultimamente.\\!\\ Você acha que, se as pessoas vieram fazer um desejo, provavelmente desejaram que Vaugarde fosse salva...)"
+      "Portuguese": "(As Árvores dos Favores parecem estar populares entre o pessoal de Vaugarde ultimamente.\\!\\ Você acha que, se as pessoas viessem fazer um desejo, provavelmente desejariam que Vaugarde fosse salva...)"
     },
     "(You don't really need to add another wish like that to the pile.\\!\\ \nThe trees are probably already on it.)": {
       "Japanese": "(みんなが願っていることを、僕も願う必要はない。\\!その願いはもう、木に聞き入れられているだろうから。)",
